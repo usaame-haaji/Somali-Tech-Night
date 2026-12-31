@@ -1,3 +1,39 @@
+/* Fonts, kept here so that the page opens quickly everywhere. */
+@font-face {
+  font-family: "Orbitron";
+  src: url("../assets/fonts/orbitron-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/poppins-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/poppins-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/poppins-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/poppins-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
 /* Global Styles */
 * {
   margin: 0;
@@ -407,4 +443,14 @@ button:focus-visible {
   .register-btn {
     transition: none;
   }
+}
+
+header h1 img {
+  margin-right: 12px;
+  border-radius: 10px;
+  vertical-align: -9px;
+}
+
+footer a {
+  color: #6ea8ea;
 }

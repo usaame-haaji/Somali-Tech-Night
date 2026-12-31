@@ -2,7 +2,7 @@
 
 A one-page website for a tech meetup in Mogadishu, built with HTML and CSS.
 
-**[Open the website](https://usaame-haaji.github.io/Somali-Tech-Night/)**
+**[Open the website](https://usaamehaaji.pages.dev/somali-tech-night/)**
 
 ![The Somali Tech Night page with its date, place and a photo of a meetup](docs/screenshot.png)
 
