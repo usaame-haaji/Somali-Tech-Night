@@ -4,8 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Somali Tech Night</title>
+    <meta
+      name="description"
+      content="Somali Tech Night brings developers, students and entrepreneurs together in Mogadishu to learn about technology."
+    />
+    <meta name="theme-color" content="#130f0d" />
+    <meta property="og:title" content="Somali Tech Night" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
 
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/style.css" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,6 +22,7 @@
       href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Poppins:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <script src="js/main.js" defer></script>
   </head>
 
   <body>
@@ -53,7 +62,12 @@
         </div>
 
         <div class="hero-image">
-          <img src="./Somali Tech Meetup in Oslo.png" alt="Somali Tech Night" />
+          <img
+            src="assets/meetup.webp"
+            alt="Three people talking around a laptop at a tech meetup"
+            width="1400"
+            height="700"
+          />
         </div>
       </section>
 
@@ -75,7 +89,7 @@
         <div class="speaker-container">
           <!-- Speaker 01 -->
           <article class="speaker-card">
-            <img src="./usaame haaji.png Remove Bcg.png" alt="Usaame Haaji" />
+            <img src="assets/usaame-haaji.webp" alt="Usaame Haaji" />
             <h3>Usaame Haaji</h3>
             <p>Software Engineer</p>
             <p>Web Development</p>
@@ -83,7 +97,7 @@
 
           <!-- Speaker 02 -->
           <article class="speaker-card">
-            <img src="image.png" alt="Abdifitaah Basshi" />
+            <img src="assets/abdifitaah-basshi.webp" alt="Abdifitaah Basshi" />
             <h3>Abdifitaah Basshi</h3>
             <p>AI Engineer</p>
             <p>Artificial Intelligence</p>
@@ -91,7 +105,7 @@
 
           <!-- Speaker 03 -->
           <article class="speaker-card">
-            <img src="./usaame haaji.png Remove Bcg.png" alt="Usaame" />
+            <img src="assets/usaame-haaji.webp" alt="Usaame" />
             <h3>Usaame</h3>
             <p>Full-Stack Developer</p>
             <p>Software Development</p>
@@ -132,7 +146,7 @@
           <h2>Location</h2>
 
           <iframe
-            src="https://maps.google.com/maps?q=Mogadishu,Somalia&z=12&output=embed"
+            src="https://maps.google.com/maps?q=Mogadishu,Somalia&amp;z=12&amp;output=embed"
             title="Mogadishu Location"
             loading="lazy"
             allowfullscreen
@@ -146,7 +160,7 @@
         <section class="register-section" id="register">
           <h2>Register</h2>
 
-          <form>
+          <form id="register-form">
             <div class="form-row">
               <input
                 type="text"
@@ -173,6 +187,7 @@
             ></textarea>
 
             <button type="submit" class="register-btn">Register Now</button>
+            <p id="register-status" role="status"></p>
           </form>
         </section>
       </div>

@@ -137,6 +137,7 @@ nav a:focus-visible {
 .hero-image img {
   display: block;
   width: 100%;
+  height: auto;
   border-radius: 12px;
   object-fit: cover;
 }
@@ -386,5 +387,24 @@ footer {
 
   .form-row {
     flex-direction: column;
+  }
+}
+
+/* Keyboard focus */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #8fc0ff;
+  outline-offset: 4px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .speaker-card,
+  .register-btn {
+    transition: none;
   }
 }
